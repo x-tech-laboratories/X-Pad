@@ -2,7 +2,7 @@
   "name": "x-pad",
   "version": "0.1.0",
   "private": true,
-  "description": "X-Pad: what it keeps, in one sentence",
+  "description": "X-Pad: one scratchpad for tasks and notes that saves itself",
   "license": "GPL-3.0-or-later",
   "type": "module",
   "main": "out/main/index.js",
@@ -23,7 +23,8 @@
     "coverage": "vitest run --coverage --config config/vitest.config.ts",
     "lint": "oxlint",
     "hash-password": "node src/server/hash_password.ts",
-    "icons": "x-app-icons"
+    "icons": "x-app-icons",
+    "seed": "node src/dev/seed_database.ts"
   },
   "dependencies": {
     "@capacitor/app": "^9.0.2",

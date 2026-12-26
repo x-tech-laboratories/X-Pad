@@ -4,10 +4,11 @@
   display_name = "X-Pad";
   env_prefix = "X_PAD";
   src = ../.;
-  description = "X-Pad: what it keeps, synced through your own server";
+  description = "One scratchpad that saves itself, the same on every device";
   module_description = "a web app that its devices sync with";
   desktop_comment = "X-Pad";
   port = 7830;
+  sync_port = 27831;
   database_file = "pad.db";
   sync_example = "https://pad.example.org/api/";
   desktop = true;

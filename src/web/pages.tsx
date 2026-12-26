@@ -1,7 +1,11 @@
-// The sections of the app, each a page with its own settings, in the order the sidebar lists them.
+// The sections of the app, in the order the sidebar lists them.
 
 import type { AppPage } from "@x-tech-laboratories/x-app/app/web/app_page";
+import { HistoryView } from "@x-tech-laboratories/x-app/app/web/item_history";
 
-import { NotesView } from "./notes/NotesView.tsx";
+import { PadView } from "./pad/PadView.tsx";
 
-export const pages: AppPage[] = [{ id: "notes", label: "Notes", view: () => <NotesView /> }];
+export const pages: AppPage[] = [
+  { id: "pad", label: "Pad", view: () => <PadView />, view_key: () => "" },
+  { id: "history", label: "History", view: () => <HistoryView subtitle="What the pad said before." /> },
+];

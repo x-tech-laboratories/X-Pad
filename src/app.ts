@@ -5,7 +5,9 @@
 import { define_app, type AppMethodsOf } from "@x-tech-laboratories/x-app/app/define";
 
 import package_json from "../package.json" with { type: "json" };
-import { notes_feature } from "./shared/notes/store.ts";
+import { history_feature } from "./shared/pad/history.ts";
+import { items_feature, link_scheme } from "./shared/pad/items.ts";
+import { pad_feature } from "./shared/pad/store.ts";
 
 // ── App ──────────────────────────────────────────────────────────────────────
 
@@ -15,13 +17,14 @@ export const app = define_app({
   env_prefix: "X_PAD",
   version: package_json.version,
   summary: "Serves X-Pad as a web app and syncs its devices.",
-  instructions: "X-Pad holds notes. Start with list_notes.",
-  data_name: "notes",
+  instructions: "X-Pad holds one scratchpad, a single Markdown text. Read it with get_pad; save_pad replaces all of it.",
+  data_name: "pad",
   database_file: "pad.db",
   backup_prefix: "pad",
   ports: { server: 7830, peer: 27831 },
   server_example: "https://pad.example.org",
-  features: [notes_feature],
+  link_scheme,
+  features: [pad_feature, history_feature, items_feature],
 });
 
 // Every call the page can make, as it makes them.
