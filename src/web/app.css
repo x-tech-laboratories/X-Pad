@@ -3,4 +3,4 @@
 .pad-status { align-self: center; }
 
 /* On a phone the page scrolls as a whole, so the pad asks for most of the screen; wider, Halon gives it the height left. */
-.pad-text { min-height: 80dvh; }
+.rich-text.pad-text { min-height: 80dvh; }
