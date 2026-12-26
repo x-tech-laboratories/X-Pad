@@ -23,7 +23,7 @@ export const app = define_app({
   server_example: "https://pad.example.org",
   link_scheme: "x-pad",
   // Not marked safe for a lock screen, since a pad may hold anything.
-  widgets: [{ id: "pad", name: "Pad", sizes: ["fill", "tall"], places: ["sidebar", "glass"] }],
+  widgets: [{ id: "pad", name: "Pad", sizes: ["fill", "tall"], places: ["sidebar", "glass", "home_screen"], shows: { entity: pad_feature.entity, empty: "Write anything" } }],
   features: [pad_feature],
 });
 
