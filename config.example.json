@@ -1,0 +1,4 @@
+{
+  "database": "dev-data/server/pad.db",
+  "backups_folder": "dev-data/server/backups"
+}

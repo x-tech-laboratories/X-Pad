@@ -1,0 +1,13 @@
+{
+  "appId": "com.xtechlaboratories.xpad",
+  "appName": "X-Pad",
+  "webDir": "out/android",
+  "android": {
+    "allowMixedContent": true
+  },
+  "plugins": {
+    "CapacitorHttp": {
+      "enabled": true
+    }
+  }
+}
