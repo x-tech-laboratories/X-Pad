@@ -6,6 +6,21 @@ One scratchpad for tasks, notes and anything else, which saves itself as you typ
 runs in a browser from its own server, as a desktop app and on Android, each keeping its own copy and syncing with the
 others, on the [X-App](https://github.com/x-tech-laboratories/X-App) base app.
 
+## Install
+
+- **Android**: with Obtainium above, or the APK from
+  [Releases](https://github.com/x-tech-laboratories/X-Pad/releases). The pad is kept by a daemon that goes on running
+  while the app is closed, on the X-Tech Node runtime, which the app offers to install when it first opens. The pad can
+  also be put on the home screen as a widget, where its tasks are ticked off in place.
+- **Linux**: the AppImage or Flatpak from the same page, or the flake's `desktop` package, or `wpe-node` for a Linux
+  phone.
+- **Server**: the flake's NixOS module, `services.x-pad`.
+
+X-Pad sends no notifications of its own. Plugins added to it run with the same rights as the app, so add only ones you
+trust.
+
+## The example app
+
 It is also the smallest complete X-app, kept as the example to read before writing another. It has no code of its own, only
 what it declares:
 

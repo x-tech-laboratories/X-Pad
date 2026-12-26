@@ -4,6 +4,7 @@
   "private": true,
   "description": "X-Pad: one scratchpad for tasks and notes that saves itself",
   "license": "GPL-3.0-or-later",
+  "repository": "github:x-tech-laboratories/X-Pad",
   "type": "module",
   "main": "out/main/index.js",
   "engines": {
@@ -37,7 +38,7 @@
     "@modelcontextprotocol/server": "^2.4.0",
     "@sqlite.org/sqlite-wasm": "3.53.4-build2",
     "@x-tech-laboratories/halon": "^0.50.19",
-    "@x-tech-laboratories/x-app": "^0.225.9",
+    "@x-tech-laboratories/x-app": "^0.225.10",
     "fastify": "^5.12.7",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
