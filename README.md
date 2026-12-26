@@ -6,12 +6,12 @@ One scratchpad for tasks, notes and anything else, which saves itself as you typ
 runs in a browser from its own server, as a desktop app and on Android, each keeping its own copy and syncing with the
 others, on the [X-App](https://github.com/x-tech-laboratories/X-App) base app.
 
-It is also the smallest complete X-app, kept as the example to read before writing another:
+It is also the smallest complete X-app, kept as the example to read before writing another. It has no code of its own, only
+what it declares:
 
-- `src/app.ts` describes the app, and each entry point beside it is one call into X-App.
-- `src/shared/pad/` is the pad: its table (`entity.ts`), its calls (`store.ts`), its history (`history.ts`) and what other
-  programs can read (`items.ts`).
-- `src/web/pad/` is its page, and `use_autosave.ts` the saving.
+- `src/app.ts`: the app, and each entry point beside it is one call into X-App.
+- `src/shared/pad/pad.ts`: what it keeps.
+- `src/web/pages.tsx`: its pages.
 
 ## Development
 
