@@ -2,7 +2,7 @@
 
 // ── Imports ──────────────────────────────────────────────────────────────────
 
-import { HistoryButton } from "@x-tech-laboratories/x-app/app/web/item_history";
+import { HistoryIcon, Icon } from "@x-tech-laboratories/x-app/web/react/icons";
 import { PageHeading } from "@x-tech-laboratories/x-app/web/react/layout";
 import { RichText } from "@x-tech-laboratories/x-app/web/react/rich_text";
 import { Loaded } from "@x-tech-laboratories/x-app/web/react/states";
@@ -15,24 +15,31 @@ import { use_autosave, type SaveState } from "./use_autosave.ts";
 function SaveStatus({ state, retry }: { state: SaveState; retry: () => void }) {
   if (state === "failed") {
     return (
-      <span role="alert">
+      <span className="pad-status" role="alert">
         Not saved. <button type="button" onClick={retry}>Try again</button>
       </span>
     );
   }
-  return <span className="muted small" role="status">{state === "saving" ? "Saving…" : "Saved"}</span>;
+  return <span className="pad-status muted small" role="status">{state === "saving" ? "Saving…" : "Saved"}</span>;
 }
 
 function Pad({ stored }: { stored: string }) {
   const { text, state, change, flush } = use_autosave(stored, (next) => calls().save_pad(next));
   return (
-    <div className="pad">
-      <PageHeading title="Pad">
-        <SaveStatus state={state} retry={() => void flush()} />
-        <HistoryButton kind="pad" item_id="pad" name="Pad" />
-      </PageHeading>
-      <RichText label="Pad" placeholder="Write anything" value={text ?? ""} on_change={change} on_blur={() => void flush()} autofocus class_name="pad-text" />
-    </div>
+    <>
+      <PageHeading
+        title="Pad"
+        actions={
+          <>
+            <SaveStatus state={state} retry={() => void flush()} />
+            <a className="button icon" href="#/history" aria-label="History" title="History">
+              <Icon icon={HistoryIcon} />
+            </a>
+          </>
+        }
+      />
+      <RichText label="Pad" placeholder="Write anything" value={text ?? ""} on_change={change} on_blur={() => void flush()} autofocus class_name="fills pad-text" />
+    </>
   );
 }
 
