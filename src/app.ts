@@ -22,6 +22,11 @@ export const app = define_app({
   ports: { server: 7830, peer: 27831 },
   server_example: "https://pad.example.org",
   link_scheme: "x-pad",
+  // Its own daemon runs on the phone too, so the pad syncs and its widget stays current while the app is closed.
+  phone: "daemon",
+  local_mcp: { default_port: 3924 },
+  // A pad may show pictures from other sites.
+  security_headers: { content_security_policy: { "img-src": ["'self'", "data:", "blob:", "https:"] } },
   // Not marked safe for a lock screen, since a pad may hold anything.
   widgets: [{ id: "pad", name: "Pad", sizes: ["fill", "tall"], places: ["sidebar", "glass", "home_screen"], shows: { entity: pad_feature.entity, empty: "Write anything" } }],
   features: [pad_feature],

@@ -4,6 +4,7 @@
   "private": true,
   "description": "X-Pad: one scratchpad for tasks and notes that saves itself",
   "license": "GPL-3.0-or-later",
+  "repository": "github:x-tech-laboratories/X-Pad",
   "type": "module",
   "main": "out/main/index.js",
   "engines": {
