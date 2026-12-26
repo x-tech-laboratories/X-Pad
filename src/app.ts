@@ -22,6 +22,8 @@ export const app = define_app({
   ports: { server: 7830, peer: 27831 },
   server_example: "https://pad.example.org",
   link_scheme: "x-pad",
+  // Not marked safe for a lock screen, since a pad may hold anything.
+  widgets: [{ id: "pad", name: "Pad", sizes: ["fill", "tall"], places: ["sidebar", "glass"] }],
   features: [pad_feature],
 });
 
