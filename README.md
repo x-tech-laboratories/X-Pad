@@ -25,7 +25,7 @@ It is also the smallest complete X-app, kept as the example to read before writi
 what it declares:
 
 - `src/app.ts`: the app, and each entry point beside it is one call into X-App.
-- `src/shared/pad/pad.ts`: what it keeps.
+- `src/shared/pad/schema.ts`: what it keeps, from which its table and migrations are made; `pad.ts` makes the feature of it.
 - `src/web/pages.tsx`: its pages.
 
 ## Development
