@@ -32,6 +32,7 @@ button on the pad opens the same list there. Versions can be compared, and any o
 - **In a browser**: from an X-Pad server of your own.
 
 <img src="/assets/screenshots/phone.png" alt="The pad filling a phone's screen, with its toolbar above the text" width="300">
+<img src="/assets/screenshots/widget.png" alt="The pad as a widget on Android's home screen, with tick boxes for its tasks" width="300">
 
 To link two devices, open **Settings**, then **Sync**, and choose **Link a device**. Each keeps the whole pad, so it can be
 read and written with no connection. When two devices changed it at the same time, the later change wins and the other
