@@ -15,6 +15,16 @@ Markdown, so it can be read by any other program.
 
 The theme button at the foot of the sidebar switches between the system's theme, light and dark.
 
+On a computer, **Keyboard shortcuts** in the sidebar lists every shortcut, such as those for bold and headings. `?` opens
+the same list, as does Ctrl+/ (Cmd+/ on a Mac), which also works while writing.
+
+## Add to it from elsewhere
+
+- **From another Android app**: select or open some text, choose **Share**, then X-Pad.
+- **From another program or a web page**: a link such as `x-pad://pad/add?text=Buy%20milk` opens the installed app.
+
+Either way X-Pad shows the text and asks first, and adds it to the end of the pad only once you choose **Add**.
+
 ## Get back what it said before
 
 Every change is kept as a version, and typing in one go counts as one change. **History** lists them, and the clock
@@ -28,7 +38,9 @@ button on the pad opens the same list there. Versions can be compared, and any o
   or take the APK from [Releases](https://github.com/x-tech-laboratories/X-Pad/releases). It asks to install the X-Tech
   Node runtime when it first opens, which keeps the pad in sync while the app is closed. The pad can also be put on the
   home screen as a widget: tick its tasks there, or tap its text to open the app.
-- **Linux**: the AppImage or Flatpak from the same page, or the Nix flake.
+- **Linux**: the AppImage or Flatpak from the same page, or the Nix flake. A right click on the app's icon in a launcher
+  offers Pad and History. To have it ready in the tray after login, with no window open, turn on **Start in the tray**
+  under **Settings**, **Desktop app**.
 - **In a browser**: from an X-Pad server of your own.
 
 <img src="/assets/screenshots/phone.png" alt="The pad filling a phone's screen, with its toolbar above the text" width="300">
