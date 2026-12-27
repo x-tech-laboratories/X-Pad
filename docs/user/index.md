@@ -39,8 +39,8 @@ button on the pad opens the same list there. Versions can be compared, and any o
   Node runtime when it first opens, which keeps the pad in sync while the app is closed. The pad can also be put on the
   home screen as a widget: tick its tasks there, or tap its text to open the app.
 - **Linux**: the AppImage or Flatpak from the same page, or the Nix flake. A right click on the app's icon in a launcher
-  offers its pages. To have it ready in the tray after login, with no window open, turn on **Start in the tray** under
-  **Settings**, **Desktop app**.
+  offers Pad and History. To have it ready in the tray after login, with no window open, turn on **Start in the tray**
+  under **Settings**, **Desktop app**.
 - **In a browser**: from an X-Pad server of your own.
 
 <img src="/assets/screenshots/phone.png" alt="The pad filling a phone's screen, with its toolbar above the text" width="300">
