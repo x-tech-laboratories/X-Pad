@@ -4,5 +4,6 @@
 let
   pinned = (builtins.fromJSON (builtins.readFile ./flake.lock)).nodes.x-app.locked;
   x_app = builtins.fetchTarball "https://github.com/${pinned.owner}/${pinned.repo}/archive/${pinned.rev}.tar.gz";
+  lib = import "${x_app}/nix/lib.nix";
 in
-(import "${x_app}/nix/lib.nix").shell pkgs (import ./app.nix)
+lib.shell pkgs (lib.app_of ../.)

@@ -29,12 +29,9 @@ trust.
 
 ## The example app
 
-It is also the smallest complete X-app, kept as the example to read before writing another. It has no code of its own, only
-what it declares:
-
-- `src/app.ts`: the app, and each entry point beside it is one call into X-App.
-- `src/shared/pad/schema.ts`: what it keeps, from which its table and migrations are made; `pad.ts` makes the feature of it.
-- `src/web/pages.tsx`: its pages.
+It is also the smallest complete X-app, kept as the example to read before writing another. It has no code of its own: the
+whole app is one object in `src/app.ts`, which says its name and ports, what it keeps, its pages and its widget. X-App
+makes everything else [from it](https://github.com/x-tech-laboratories/X-App/blob/main/docs/guides/manifest.md).
 
 ## Development
 

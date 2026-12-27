@@ -1,7 +1,7 @@
 # Instructions for AI agents
 
-X-Pad runs on the X-App base app: `src/app.ts` describes it with `define_app`, and each entry point is one call
-into X-App. Its own code is its features (`src/shared/<feature>/`) and pages (`src/web/`).
+X-Pad runs on the X-App base app: the whole of it is the `define_app` object in `src/app.ts`, and X-App makes its entry
+points, pages and builds from that. It holds declarations only; anything it lacks belongs in X-App.
 
 ## X-Tech standards
 
