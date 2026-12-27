@@ -1,36 +1,58 @@
-// X-Pad as the base app runs it: its name, ports and files, and its features.
+// X-Pad: one scratchpad, a single Markdown text, the same on every device. X-App runs all of it from this object.
 
-// ── Imports ──────────────────────────────────────────────────────────────────
+import { define_app } from "@x-tech-laboratories/x-app";
 
-import { define_app, type AppMethodsOf } from "@x-tech-laboratories/x-app/app/define";
+const morning = `## Today
 
-import package_json from "../package.json" with { type: "json" };
-import { pad_feature } from "./shared/pad/pad.ts";
+- [ ] Water the plants
+- [ ] Call the dentist about Thursday
+- [ ] Return the library books
 
-// ── App ──────────────────────────────────────────────────────────────────────
+## Shopping
 
-export const app = define_app({
+- Oat milk
+- Coffee
+- Lamp bulbs, the small screw kind
+
+The spare key is with **Sam**.`;
+
+export default define_app({
   id: "x-pad",
   name: "X-Pad",
-  env_prefix: "X_PAD",
-  version: package_json.version,
+  description: "One scratchpad that saves itself",
   summary: "Serves X-Pad as a web app and syncs its devices.",
   instructions: "X-Pad holds one scratchpad, a single Markdown text. Read it with get_pad; update_pad replaces all of it.",
   data_name: "pad",
-  database_file: "pad.db",
-  backup_prefix: "pad",
-  ports: { server: 7830, peer: 27831 },
+  ports: { server: 7830, sync: 27831, mcp: 3924 },
   server_example: "https://pad.example.org",
-  link_scheme: "x-pad",
-  // Its own daemon runs on the phone too, so the pad syncs and its widget stays current while the app is closed.
-  phone: "daemon",
-  local_mcp: { default_port: 3924 },
-  // A pad may show pictures from other sites.
-  security_headers: { content_security_policy: { "img-src": ["'self'", "data:", "blob:", "https:"] } },
-  // Not marked safe for a lock screen, since a pad may hold anything.
-  widgets: [{ id: "pad", name: "Pad", sizes: ["fill", "tall"], places: ["sidebar", "glass", "home_screen"], shows: { entity: pad_feature.entity, empty: "Write anything" } }],
-  features: [pad_feature],
-});
 
-// Every call the page can make, as it makes them.
-export type AppMethods = AppMethodsOf<typeof app>;
+  records: {
+    pad: {
+      label: "Pad",
+      single: true,
+      body: "text",
+      fields: { text: { type: "markdown", hint: "What is written on the pad, as Markdown.", placeholder: "Write anything" } },
+    },
+  },
+
+  pages: {
+    pad: { label: "Pad", shows: "pad" },
+    history: { label: "History", shows: "history", subtitle: "What the pad said before." },
+  },
+
+  // Not marked safe for a lock screen, since a pad may hold anything.
+  widgets: {
+    pad: { name: "Pad", shows: "pad", sizes: ["fill", "tall"], places: ["sidebar", "glass", "home_screen"] },
+  },
+
+  // A pad may show pictures from other sites.
+  security: { images_from: ["https:"] },
+
+  // The second write is the day's later edit, so the pad's history holds more than one version.
+  dev: {
+    seed: ({ commands }) => {
+      commands.update_pad({ text: morning });
+      commands.update_pad({ text: `${morning.replace("[ ] Water", "[x] Water").replace("- Coffee\n", "")}\n\n> Idea: a shelf over the desk, 80 cm wide.` });
+    },
+  },
+});

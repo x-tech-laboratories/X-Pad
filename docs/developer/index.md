@@ -3,16 +3,15 @@ title: Developer guide
 description: How X-Pad is put together, as the smallest complete X-app, and how to run it.
 ---
 
-X-Pad is the smallest complete X-app, kept as the example to read before writing another. It has no code of its own, only
-what it declares; [X-App](https://github.com/x-tech-laboratories/X-App) does the rest.
+X-Pad is the smallest complete X-app, kept as the example to read before writing another. It has no code of its own: the
+whole app is one object in `src/app.ts`, and [X-App](https://github.com/x-tech-laboratories/X-App) makes the tables, calls,
+sync, pages and every program [from it](https://github.com/x-tech-laboratories/X-App/blob/main/docs/guides/manifest.md).
 
-| File | What it declares |
+| Path | What it holds |
 | --- | --- |
-| `src/app.ts` | The app: its name, ports, widgets and features |
-| `src/shared/pad/schema.ts` | What it keeps, from which its table and migrations are made |
-| `src/shared/pad/pad.ts` | The feature made of it, with its calls, history and search |
-| `src/web/pages.tsx` | Its pages |
-| `src/server`, `src/daemon`, `src/main`, `src/preload` | The entry points, each one call into X-App |
+| `src/app.ts` | The app: its name, ports, records, pages, widget and sample data |
+| `migrations/` | What `npm run db:generate` wrote for each change to the records |
+| `app.json` | The app's names and ports for Nix, written by `npm run facts` |
 
 ## Run it
 
@@ -25,7 +24,8 @@ npm run dev               # the desktop app
 npm test
 ```
 
-After changing a field in `schema.ts`, `npm run db:generate` writes the migration.
+After changing a record's fields in `src/app.ts`, `npm run db:generate` writes the migration; after changing a name or
+port, `npm run facts` writes `app.json`.
 
 ## Sample data and screenshots
 

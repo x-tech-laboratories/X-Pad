@@ -8,3 +8,4 @@ result-*
 dev-data/
 coverage/
 android/
+capacitor.config.json

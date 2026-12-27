@@ -1,0 +1,14 @@
+{
+  "name": "x-pad",
+  "display_name": "X-Pad",
+  "env_prefix": "X_PAD",
+  "description": "One scratchpad that saves itself",
+  "module_description": "a web app that its devices sync with",
+  "desktop_comment": "One scratchpad that saves itself",
+  "link_scheme": "x-pad",
+  "app_id": "com.xtechlaboratories.xpad",
+  "port": 7830,
+  "sync_port": 27831,
+  "database_file": "pad.db",
+  "sync_example": "https://pad.example.org/api/"
+}

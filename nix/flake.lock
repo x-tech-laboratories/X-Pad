@@ -52,7 +52,6 @@
     },
     "root": {
       "inputs": {
-        "flake-utils": "flake-utils",
         "nixpkgs": "nixpkgs",
         "wpe-node": "wpe-node",
         "x-app": "x-app"
@@ -75,9 +74,7 @@
     },
     "wpe-node": {
       "inputs": {
-        "flake-utils": [
-          "flake-utils"
-        ],
+        "flake-utils": "flake-utils",
         "nixpkgs": "nixpkgs_2"
       },
       "locked": {

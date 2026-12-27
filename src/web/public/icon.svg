@@ -1,5 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
-  <!-- A pad of paper with three written lines, cut out of the X-Tech hexagon. -->
-  <title>X-Pad</title>
-  <path fill="#0088ff" fill-rule="evenodd" d="M63 32 47.5 58.847 16.5 58.847 1 32 16.5 5.153 47.5 5.153ZM19 16V48H45V16ZM24 23H40V26H24ZM24 30.5H40V33.5H24ZM24 38H34V41H24Z"/>
-</svg>
