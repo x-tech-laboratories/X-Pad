@@ -19,7 +19,8 @@ The screenshots show the example pad from `npm run seed`. The [docs](docs/index.
 - **Android**: with Obtainium above, or the APK from
   [Releases](https://github.com/x-tech-laboratories/X-Pad/releases). The pad is kept by a daemon that goes on running
   while the app is closed, on the X-Tech Node runtime, which the app offers to install when it first opens. The pad can
-  also be put on the home screen as a widget, where its tasks are ticked off in place.
+  also be put on the home screen as a widget, where its tasks are ticked off in place. Text
+  shared from another app is added to its end, once you agree.
 - **Linux**: the AppImage or Flatpak from the same page, or the flake's `desktop` package, or `wpe-node` for a Linux
   phone.
 - **Server**: the flake's NixOS module, `services.x-pad`.

@@ -10,5 +10,17 @@
   "port": 7830,
   "sync_port": 27831,
   "database_file": "pad.db",
-  "sync_example": "https://pad.example.org/api/"
+  "sync_example": "https://pad.example.org/api/",
+  "launcher_actions": [
+    {
+      "id": "1-pad",
+      "label": "Pad",
+      "opens": "pad"
+    },
+    {
+      "id": "2-history",
+      "label": "History",
+      "opens": "history"
+    }
+  ]
 }
