@@ -1,3 +1,4 @@
+# ── X-App's part, written by npx x-app files ──
 .claude/
 node_modules
 out/
@@ -9,3 +10,4 @@ dev-data/
 coverage/
 android/
 capacitor.config.json
+# ── The app's own ignored paths go below ──

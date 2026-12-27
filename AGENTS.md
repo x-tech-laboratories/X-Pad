@@ -3,6 +3,8 @@
 X-Pad runs on the X-App base app: the whole of it is the `define_app` object in `src/app.ts`, and X-App makes its entry
 points, pages and builds from that. It holds declarations only; anything it lacks belongs in X-App.
 
+<!-- ── X-App's part, written by npx x-app files ── -->
+
 ## X-Tech standards
 
 - Follow the [Application Standard](https://x-tech-laboratories.github.io/standards/application/) and the
@@ -32,3 +34,7 @@ points, pages and builds from that. It holds declarations only; anything it lack
   move to the latest X-App, fix what Breaking lists, stop using what Deprecated lists, adopt what Added lists wherever
   X-Pad could use it, and drop X-Pad's own workarounds for what Fixed lists.
 - The weekly "Update to X-App" issue holds the same list; the update closes it.
+- Run `npx x-app files` in that pull request. It writes the files X-App keeps for the app, such as the workflows and the
+  marked part of this file, which nobody changes by hand; the app's own lines go outside the marked parts.
+
+<!-- ── The app's own instructions go below ── -->

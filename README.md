@@ -36,13 +36,15 @@ makes everything else [from it](https://github.com/x-tech-laboratories/X-App/blo
 ## Development
 
 ```
-nix-shell nix/shell.nix   # or nix develop ./nix
+nix develop ./nix         # Node and the tools
 npm install
-npm run dev:server        # the server, against config.example.json
+npm run build             # the page and the server
+npm run seed -- dev-data/server/pad.db            # an example pad
+npm run hash-password -- dev-data/password.hash   # the password to sign in with
+npm run dev:server        # the server, on that pad
 npm run dev:web           # the page, in a browser
 npm run dev               # the desktop app
-npm run seed -- dev-data/server/pad.db   # an example pad
-npm test
+npm test                  # X-App's checks of the app
 ```
 
 ## License

@@ -19,14 +19,16 @@
     "build:android": "tsc && x-app build android",
     "start": "NODE_ENV=production node out/server/server.js",
     "typecheck": "tsc",
-    "test": "vitest run --config config/vitest.config.ts",
-    "coverage": "vitest run --coverage --config config/vitest.config.ts",
+    "test": "x-app test",
+    "coverage": "x-app test --coverage",
     "lint": "oxlint",
     "hash-password": "node out/server/hash_password.js",
-    "icons": "x-app-icons",
     "facts": "x-app facts",
     "db:generate": "x-app db",
     "seed": "x-app seed"
+  },
+  "x-app-check": {
+    "coverage_floor": 99
   },
   "dependencies": {
     "@capacitor/app": "^9.0.2",
@@ -39,7 +41,7 @@
     "@modelcontextprotocol/server": "^2.4.0",
     "@sqlite.org/sqlite-wasm": "3.53.4-build2",
     "@x-tech-laboratories/halon": "^0.50.21",
-    "@x-tech-laboratories/x-app": "^0.226.7",
+    "@x-tech-laboratories/x-app": "^0.226.9",
     "fastify": "^5.12.7",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
