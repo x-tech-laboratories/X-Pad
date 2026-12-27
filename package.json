@@ -25,6 +25,7 @@
     "lint": "oxlint",
     "hash-password": "node src/server/hash_password.ts",
     "icons": "x-app-icons",
+    "db:generate": "for config in src/shared/*/drizzle.config.ts; do drizzle-kit generate --config \"$config\" && x-app-bundle-migrations \"$(dirname \"$config\")/migrations\" || exit 1; done",
     "seed": "node src/dev/seed_database.ts"
   },
   "dependencies": {
@@ -54,6 +55,7 @@
     "@types/react-dom": "^19.3.0",
     "@vitejs/plugin-react": "^6.3.0",
     "@vitest/coverage-v8": "^5.1.1",
+    "drizzle-kit": "1.0.0-rc.6",
     "electron": "^45.5.0",
     "electron-builder": "^26.18.0",
     "electron-vite": "^6.0.0",
