@@ -1,0 +1,43 @@
+---
+title: User guide
+description: Writing on the pad, getting back what it said before, and having it on every device.
+---
+
+## Write
+
+Open X-Pad and write. It saves as you type; the word beside the title says when it has. The toolbar makes text bold,
+italic, struck through or code, and adds headings, lists, tasks to tick off, quotes and code blocks. The text is kept as
+Markdown, so it can be read by any other program.
+
+| Light | Dark |
+| --- | --- |
+| ![The pad in the light theme, with tasks, a shopping list and a quote](/assets/screenshots/pad.png) | ![The same pad in the dark theme](/assets/screenshots/dark.png) |
+
+The theme button at the foot of the sidebar switches between the system's theme, light and dark.
+
+## Get back what it said before
+
+Every change is kept as a version, and typing in one go counts as one change. **History** lists them, and the clock
+button on the pad opens the same list there. Versions can be compared, and any older one restored.
+
+![The History page, listing the pad's creation and a later edit, each with its time and where it was made](/assets/screenshots/history.png)
+
+## Have it on every device
+
+- **Android**: get it with [Obtainium](https://apps.obtainium.imranr.dev/redirect?r=obtainium://add/https://github.com/x-tech-laboratories/X-Pad),
+  or take the APK from [Releases](https://github.com/x-tech-laboratories/X-Pad/releases). It asks to install the X-Tech
+  Node runtime when it first opens, which keeps the pad in sync while the app is closed. The pad can also be put on the
+  home screen as a widget: tick its tasks there, or tap its text to open the app.
+- **Linux**: the AppImage or Flatpak from the same page, or the Nix flake.
+- **In a browser**: from an X-Pad server of your own.
+
+<img src="/assets/screenshots/phone.png" alt="The pad filling a phone's screen, with its toolbar above the text" width="300">
+
+To link two devices, open **Settings**, then **Sync**, and choose **Link a device**. Each keeps the whole pad, so it can be
+read and written with no connection. When two devices changed it at the same time, the later change wins and the other
+stays in the history.
+
+## Export, back up and extend
+
+**Settings** has import and export as JSON and CSV, and backups. **Plugins** takes added ones, such as another export
+format. A plugin runs with the same rights as the app, so add only ones you trust.

@@ -6,6 +6,14 @@ One scratchpad for tasks, notes and anything else, which saves itself as you typ
 runs in a browser from its own server, as a desktop app and on Android, each keeping its own copy and syncing with the
 others, on the [X-App](https://github.com/x-tech-laboratories/X-App) base app.
 
+![The pad with a list of today's tasks, a shopping list and a quoted idea, and a sidebar with Pad, History and Plugins](docs/public/assets/screenshots/pad.png)
+
+| | |
+| --- | --- |
+| ![The History page, listing the pad's versions with the time of each](docs/public/assets/screenshots/history.png) | ![The pad in the dark theme](docs/public/assets/screenshots/dark.png) |
+
+The screenshots show the example pad from `npm run seed`. The [docs](docs/index.md) hold the user and developer guides.
+
 ## Install
 
 - **Android**: with Obtainium above, or the APK from
