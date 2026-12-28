@@ -6,7 +6,7 @@ One scratchpad for tasks, notes and anything else, which saves itself as you typ
 runs in a browser from its own server, as a desktop app and on Android, each keeping its own copy and syncing with the
 others, on the [X-App](https://github.com/x-tech-laboratories/X-App) base app.
 
-![The pad with a list of today's tasks, a shopping list and a quoted idea, and a sidebar with Pad, History and Plugins](docs/public/assets/screenshots/pad.png)
+![The pad with a list of today's tasks, a shopping list and a quoted idea, and a sidebar with Pad and History](docs/public/assets/screenshots/pad.png)
 
 | | |
 | --- | --- |

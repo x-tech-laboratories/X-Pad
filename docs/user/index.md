@@ -52,5 +52,5 @@ stays in the history.
 
 ## Export, back up and extend
 
-**Settings** has import and export as JSON and CSV, and backups. **Plugins** takes added ones, such as another export
-format. A plugin runs with the same rights as the app, so add only ones you trust.
+**Settings** has import and export as JSON and CSV, backups, and **Plugins**, which takes added ones, such as another
+export format. A plugin runs with the same rights as the app, so add only ones you trust.
