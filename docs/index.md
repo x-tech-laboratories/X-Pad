@@ -17,4 +17,4 @@ X-Pad is a single page to write on. There are no files, folders or titles to thi
 runs in a browser from its own server, as a desktop app and on Android, each keeping its own copy and syncing with the
 others.
 
-![The pad with a list of today's tasks, a shopping list and a quoted idea, and a sidebar with Pad, History and Plugins](/assets/screenshots/pad.png)
+![The pad with a list of today's tasks, a shopping list and a quoted idea, and a sidebar with Pad and History](/assets/screenshots/pad.png)
