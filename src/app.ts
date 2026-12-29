@@ -1,6 +1,7 @@
 // X-Pad: one scratchpad, a single Markdown text, the same on every device. X-App runs all of it from this object.
 
 import { define_app } from "@x-tech-laboratories/x-app";
+import { HistoryIcon, NotesIcon } from "@x-tech-laboratories/x-app/web/react/icons";
 
 const morning = `## Today
 
@@ -36,8 +37,8 @@ export default define_app({
   },
 
   pages: {
-    pad: { label: "Pad", shows: "pad" },
-    history: { label: "History", shows: "history", subtitle: "What the pad said before." },
+    pad: { label: "Pad", shows: "pad", icon: NotesIcon },
+    history: { label: "History", shows: "history", subtitle: "What the pad said before.", icon: HistoryIcon },
   },
 
   // Not marked safe for a lock screen, since a pad may hold anything.

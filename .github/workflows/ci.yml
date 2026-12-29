@@ -45,6 +45,12 @@ jobs:
         with:
           targets: ./nix#default ./nix#desktop
       # ── The app's own steps of the nix job go below ──
+
+      # Builds the Linux phone app, with WebKit downloaded from the binary caches.
+      - uses: x-tech-laboratories/X-App/.github/actions/app-nix@main
+        with:
+          targets: ./nix#wpe-node
+
   # ── X-App's part, written by npx x-app files ──
 
   android:
