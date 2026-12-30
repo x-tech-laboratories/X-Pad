@@ -46,6 +46,9 @@ export default define_app({
     pad: { name: "Pad", shows: "pad", sizes: ["fill", "tall"], places: ["sidebar", "glass", "home_screen"] },
   },
 
+  // The flake also gives the package X-DE loads, one for every processor.
+  package: { nix: { x_de: true } },
+
   // A pad may show pictures from other sites.
   security: { images_from: ["https:"] },
 
