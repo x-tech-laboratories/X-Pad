@@ -9,6 +9,9 @@ Open X-Pad and write. It saves as you type; the word beside the title says when 
 italic, struck through or code, and adds headings, lists, tasks to tick off, quotes and code blocks. The text is kept as
 Markdown, so it can be read by any other program.
 
+A Markdown table that another program or device wrote, or a table pasted from a web page, shows as a table; with the
+caret in it, the toolbar adds and removes rows and columns.
+
 | Light | Dark |
 | --- | --- |
 | ![The pad in the light theme, with tasks, a shopping list and a quote](/assets/screenshots/pad.png) | ![The same pad in the dark theme](/assets/screenshots/dark.png) |
