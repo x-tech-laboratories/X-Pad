@@ -28,6 +28,8 @@ The screenshots show the example pad from `npm run seed`. The [docs](docs/index.
   ticked off in place. Text shared from another app is added to its end, once you agree.
 - **Linux**: the AppImage or Flatpak from the same page, or the flake's `desktop` package, or `wpe-node` for a Linux
   phone.
+- **[X-DE](https://github.com/x-tech-laboratories/X-DE)**: the flake's `x-de` package, one for every processor, such as
+  Google Glass's.
 - **Server**: the flake's NixOS module, `services.x-pad`.
 
 X-Pad sends no notifications of its own. Plugins added to it run with the same rights as the app, so add only ones you
