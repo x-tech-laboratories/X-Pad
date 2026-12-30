@@ -12,6 +12,10 @@ Markdown, so it can be read by any other program.
 A Markdown table that another program or device wrote, or a table pasted from a web page, shows as a table; with the
 caret in it, the toolbar adds and removes rows and columns.
 
+Words that cannot be saved, such as while the server is away or after you were signed out, stay in this browser and are
+sent later. If the pad has changed meanwhile, a notice above it offers to read them, use them instead or throw them away.
+They stay in that browser even after you sign out.
+
 | Light | Dark |
 | --- | --- |
 | ![The pad in the light theme, with tasks, a shopping list and a quote](/assets/screenshots/pad.png) | ![The same pad in the dark theme](/assets/screenshots/dark.png) |
