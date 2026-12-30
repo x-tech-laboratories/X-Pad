@@ -49,9 +49,6 @@ export default define_app({
   // The flake also gives the package X-DE loads, one for every processor.
   package: { nix: { x_de: true } },
 
-  // A pad may show pictures from other sites.
-  security: { images_from: ["https:"] },
-
   // The second write is the day's later edit, so the pad's history holds more than one version.
   dev: {
     seed: ({ commands }) => {

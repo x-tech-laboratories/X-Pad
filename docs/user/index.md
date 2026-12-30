@@ -20,7 +20,16 @@ They stay in that browser even after you sign out.
 | --- | --- |
 | ![The pad in the light theme, with tasks, a shopping list and a quote](/assets/screenshots/pad.png) | ![The same pad in the dark theme](/assets/screenshots/dark.png) |
 
-The theme button at the foot of the sidebar switches between the system's theme, light and dark.
+Each device, and each browser, chooses its own theme. The theme button at the foot of the sidebar steps through four choices,
+and calls them **Light theme**, **Dark theme**, **Device theme** and **Synced theme**. The same four are under **Settings**,
+**General**, as **Theme on this device**:
+
+- **Light** or **Dark**: always that one, on this device only.
+- **Follow device**: light or dark as the device itself is set.
+- **Follow synced**: the theme your devices share, chosen under **Synced theme** just below. A new device starts on this.
+
+To change the theme of all your devices at once, leave them on **Follow synced** and change **Synced theme** on any
+of them.
 
 On a computer, **Keyboard shortcuts** in the sidebar lists every shortcut, such as those for bold and headings. `?` opens
 the same list, as does Ctrl+/ (Cmd+/ on a Mac), which also works while writing.
