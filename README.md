@@ -1,5 +1,11 @@
 # X-Pad
 
+[![Latest release](https://img.shields.io/github/v/release/x-tech-laboratories/X-Pad?style=for-the-badge&logo=github&label=Release)](https://github.com/x-tech-laboratories/X-Pad/releases/latest)
+[![Download AppImage](https://img.shields.io/badge/Linux-AppImage-blue?style=for-the-badge&logo=appimage&logoColor=white)](https://github.com/x-tech-laboratories/X-Pad/releases/latest/download/x-pad-x86_64.AppImage)
+[![Download Flatpak](https://img.shields.io/badge/Linux-Flatpak-4A90D9?style=for-the-badge&logo=flatpak&logoColor=white)](https://github.com/x-tech-laboratories/X-Pad/releases/latest/download/x-pad-x86_64.flatpak)
+[![Download Android APK](https://img.shields.io/badge/Android-APK-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/x-tech-laboratories/X-Pad/releases/latest/download/x-pad.apk)
+[![Nix Flake](https://img.shields.io/badge/Nix-Flake-5277C3?style=for-the-badge&logo=nixos&logoColor=white)](nix/flake.nix)
+
 <a href="https://apps.obtainium.imranr.dev/redirect?r=obtainium://add/https://github.com/x-tech-laboratories/X-Pad"><img alt="Get it on Obtainium" src="https://x-tech-laboratories.github.io/obtainium.png" height="48"></a>
 
 One scratchpad for tasks, notes and anything else, which saves itself as you type and is the same on every device. It
