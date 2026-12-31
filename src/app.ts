@@ -27,7 +27,7 @@ export default define_app({
   ports: { server: 7830, sync: 27831, mcp: 3924 },
   server_example: "https://pad.example.org",
 
-  records: {
+  entities: {
     pad: {
       label: "Pad",
       single: true,
