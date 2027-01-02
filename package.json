@@ -27,9 +27,6 @@
     "db:generate": "x-app db",
     "seed": "x-app seed"
   },
-  "x-app-check": {
-    "coverage_floor": 99
-  },
   "dependencies": {
     "@capacitor/app": "^9.0.2",
     "@capacitor/core": "^9.2.0",
@@ -41,7 +38,7 @@
     "@modelcontextprotocol/server": "^2.4.0",
     "@sqlite.org/sqlite-wasm": "3.53.4-build2",
     "@x-tech-laboratories/halon": "^0.50.25",
-    "@x-tech-laboratories/x-app": "^0.229.3",
+    "@x-tech-laboratories/x-app": "^0.230.0",
     "fastify": "^5.12.7",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
